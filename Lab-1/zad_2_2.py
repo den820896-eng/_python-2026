@@ -1,5 +1,5 @@
 
-from mod import expression, fibonacci
+from zad_2_1 import expression, fibonacci
 
 
 def read_float(text):
